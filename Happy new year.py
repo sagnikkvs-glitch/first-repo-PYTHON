@@ -1,4 +1,3 @@
-
 import time
 
 print("🎆 HAPPY NEW YEAR 2027 🎆")
